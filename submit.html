@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Your Complain</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+    <div class="img">
+        <div class="submit">
+            <h2>Submit</h2>
+            <p class="sub-text">Enter all details correctly with a proof </p>
+            <a href="dashboard.php" class="back-btn">← Back</a>
+
+
+            <form action="submit_complaint.php" id="complaint-form" method="post" enctype="multipart/form-data">
+
+                <label for="roll_num">Roll Number</label>
+                <input type="number" id="roll_num" name="roll_num"  placeholder="Enter your Roll no"
+                    required>
+
+                <label for="erp_id">ERP ID</label>
+                <input type="text" id="erp_id" name="erp_id" placeholder="Enter your ERP ID" required>
+
+                <label for="branch">Select Your Branch</label>
+                <select name="branch" id="branch" required>
+                    <option value="">-- Select Category --</option>
+                    <option value="CS">CS</option>
+                    <option value="CSE">CSE</option>
+                    <option value="AI">AI</option>
+                    <option value="AI/ML">AI/ML</option>
+                    <option value="DS">DS</option>
+                    <option value="CSE-R">CSE-R</option>
+                    <option value="IOT">IOT</option>
+                    <option value="IT">IT</option>
+                    <option value="ECE">ECE</option>
+                    <option value="Mechanical">Mechanical</option>
+                    <option value="CYS">CYS</option>
+                </select>
+
+                <label for="section">Select Your Section</label>
+                <select name="section" id="section" required>
+                    <option value="">-- Select Section --</option>
+                    <option value="A">A</option>
+                    <option value="B">B</option>
+                    <option value="C">C</option>
+                </select>
+
+                <label for="category">Select Category</label>
+                <select name="category" id="category" required>
+                    <option value="">-- Select Category --</option>
+                    <option value="Hostel">Hostel</option>
+                    <option value="Library">Library</option>
+                    <option value="Cafeteria">Cafeteria</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Academic">Academic</option>
+                    <option value="Faculty">Faculty</option>
+                    <option value="Infrastructure">Infrastructure</option>
+                </select>
+
+                <label for="complain">Explain Your Complain</label>
+                <textarea id="complain-text" name="complain" rows="10" cols="30" required></textarea>
+
+                <label for="proof">Upload Proof (Image/Video)</label>
+                <input type="file" name="proof" id="proof" accept="image/*,video/*" required>
+                <p id="complaint-error" style="color:red;" class="error"></p>
+
+
+                <button type="submit">Submit</button>
+            </form>
+
+        </div>
+    </div>
+    <script src="project.js"></script>
+
+
+</body>
+
+</html>
